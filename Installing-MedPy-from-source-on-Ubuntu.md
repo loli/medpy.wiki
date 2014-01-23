@@ -1,0 +1,33 @@
+This page contains a step-by-step instruction on how to install _MedPy _ from source on a Ubuntu machine. It has been tested on a virgin installation of Ubuntu 12.04 LTS, but should be equally valid for all newer and most older versions.
+
+# Installing the requirements
+## 1. Installing boost.python
+The Boost.Python library is required to compile the graph cut python bindings. They can be installed by calling
+`sudo apt-get install libboost-python-dev`
+
+## 2. Installing required python packages
+# 1. Installing pip
+We will use _pip_ and _PyPI - the Python Package Index_ ([https://pypi.python.org/‎](https://pypi.python.org/‎)) to install the required Python packages. _Pip_ can be installed by running
+`sudo apt-get install python-pip`
+
+# 2. Installing numpy and scipy
+MedPy requires scipy as well as numpy. Simply run
+`sudo pip install numpy`
+and then
+`sudo pip install scipy`
+(The Ubuntu packages of scipy and numpy might also suffice, but it is better to use the packages from _PyPI_
+!TODO: Test if they really suffice!
+
+# 3. Installing nibabel (for Nifti and Analyze support)
+`sudo pip install nibabel`
+
+# 4. Installing pydicom (for DICOM support)
+`sudo pip install pydicom`
+
+## Installing MedPy from source
+### 1. Getting the source
+
+
+## Installing ITK and python ITK bindings
+The ITK library is required for some scripts and for the full medical image processing support.
+(Is the ubuntu package enough? Probably not!)
