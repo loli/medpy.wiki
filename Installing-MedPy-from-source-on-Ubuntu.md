@@ -34,12 +34,18 @@ Installing MedPy from source
 ============================
 1.Getting the source
 ---------------------
-Here I only describe the easiest way. Alternatively, you could clone the _git_ repository.
+Here I only describe the easiest way. Alternatively, you could clone the git repository.
+
 Change to your target directory, then download with
+
 `wget https://github.com/loli/medpy/archive/master.zip`
+
 unpack
+
 `unzip master.zip`
+
 and enter the source directory
+
 `cd medpy-master`
 
 2.Installing
@@ -63,11 +69,11 @@ and ignore the warnings that appear while compiling the graph-cut python binding
 3.Test installation
 -------------------
 Start the Python console with `python` resp. `ipython` and then type `import medpy`. If no error message occurs, you've successfully installed _MedPy_!
-_MedPy_ is shipped with a [number of scripts][./Script-shipped-with-MedPy] that are all prefixed `medpy_`. For example, you can create a grid image with
+_MedPy_ is shipped with a [number of scripts](./Script-shipped-with-MedPy) that are all prefixed `medpy_`. For example, you can create a grid image with
 
 `medpy_grid.py test.nii.gz 5 -s 50,100,150 -p 0.1,0.2,0.3 -o 10,20,30`
 
-and then display some information about the image using
+and then display some information about the image by calling
 
 `medpy_info.py test.nii.gz`
 
