@@ -1,3 +1,6 @@
 Welcome to the MedPy wiki!
 
-Under construction!
+* [Installing MedPy from source on Ubuntu](./Installing-MedPy-from-source-on-Ubuntu)
+* [Uninstall MedPy](./Uninstall-MedPy)
+
+Remainder under construction!
