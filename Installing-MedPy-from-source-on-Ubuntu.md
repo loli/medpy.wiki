@@ -2,20 +2,21 @@ This page contains a step-by-step instruction on how to install _MedPy _ from so
 
 # Installing the requirements
 ## 1. Installing boost.python
-The Boost.Python library is required to compile the graph cut python bindings. They can be installed by calling
+The [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/index.html) library is required to compile the graph cut python bindings. They can be installed by calling
 `sudo apt-get install libboost-python-dev`
 
 ## 2. Installing required python packages
 # 1. Installing pip
-We will use _pip_ and _PyPI - the Python Package Index_ ([https://pypi.python.org/‎](https://pypi.python.org/‎)) to install the required Python packages. _Pip_ can be installed by running
+We will use _pip_ and the packages from [_PyPI - the Python Package Index_](https://pypi.python.org/‎) to install the required Python packages. _Pip_ can be installed by running
 `sudo apt-get install python-pip`
 
 # 2. Installing numpy and scipy
-MedPy requires scipy as well as numpy. Simply run
+_MedPy_ requires [scipy](http://http://scipy.org) as well as [numpy](http://numpy.org). Simply run
 `sudo pip install numpy`
 and then
 `sudo pip install scipy`
-(The Ubuntu packages of scipy and numpy might also suffice, but it is better to use the packages from _PyPI_
+both of which will take some time, as they are compiled from source.
+(The Ubuntu packages of scipy and numpy might also suffice, but it is better to use the up-to-date packages from _PyPI_)
 !TODO: Test if they really suffice!
 
 # 3. Installing nibabel (for Nifti and Analyze support)
