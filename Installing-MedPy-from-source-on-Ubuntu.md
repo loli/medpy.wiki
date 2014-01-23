@@ -1,6 +1,6 @@
-This page contains a step-by-step instruction on how to install _MedPy _ from source on an Ubuntu machine. It has been tested on a virgin installation of Ubuntu 12.04 LTS, but should be equally valid for all newer and most older versions.
+This page contains a step-by-step instruction on how to install _MedPy_ from source on an Ubuntu machine. It has been tested on a virgin installation of Ubuntu 12.04 LTS, but should be equally valid for all newer and most older versions.
 
-If you are inpatient and simply want to test _MedPy_, see the [Fast path](#fastpath) section below. Otherwise follow the more detailed description.
+If you are inpatient and simply want to test _MedPy_, see the [Fast path](#fastpath) section at the bottom of the page. Otherwise follow the more detailed description.
 
 Installing the requirements
 ===========================
@@ -18,17 +18,17 @@ The [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/index.ht
 
 `sudo apt-get install libboost-python-dev`
 
-3.numpy and scipy
+3.Numpy and scipy
 -----------------
-_MedPy_ requires [scipy](http://http://scipy.org) as well as [numpy](http://numpy.org).
+_MedPy_ requires [scipy](http://scipy.org) as well as [numpy](http://numpy.org) for efficient image array processing.
 
-`sudo apt-get python-numpy python-scipy`
+`sudo apt-get install python-numpy python-scipy`
 
 4.NiBabel and PyDicom
 ---------------------
-Two libraries for reading and writing medical image format (NIfTI, Analyze and Dicom). They should be installed for the minimal IO functionalities. For a wider support of image formats, see the [Installing ITK bindings][./Installing-ITK-bindings] page.
+Two libraries for reading and writing medical image formats (NIfTI, Analyze and Dicom). They should be installed for the minimal IO functionalities. For a wider support of image formats, [install the ITK bindings](./Installing-ITK-bindings).
 
-`sudo apt-get python-nibabel python-dicom`
+`sudo apt-get install python-nibabel python-dicom`
 
 Installing MedPy from source
 ============================
@@ -76,7 +76,11 @@ and then display some information about the image using
 Fast path
 =========
 `sudo apt-get install libboost-python-dev python-numpy python-scipy python-nibabel python-dicom`
+
 `wget https://github.com/loli/medpy/archive/master.zip`
+
 `unzip master.zip`
+
 `cd medpy-master`
+
 `sudo python setup.py install`
