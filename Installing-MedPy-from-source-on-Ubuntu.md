@@ -3,12 +3,12 @@ This page contains a step-by-step instruction on how to install _MedPy_ from sou
 If you are inpatient and simply want to test _MedPy_, see the [Fast path installation](#fast-path-installation) section at the bottom of the page. Otherwise follow the more detailed description.
 
 ##### Table of contents
-[Installing the requirements](#installing-the-requirements)
-[Installing MedPy from source](#installing-medpy-from-source)
-1. [Getting the source](#1getting-the-source)
-2. [Installing](#2installing)
-3. [Testing the installation](#3testing-the-installation)
-[Fast path installation](#fast-path-installation)
+[Installing the requirements](#installing-the-requirements)  
+[Installing MedPy from source](#installing-medpy-from-source)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.Getting the source](#1getting-the-source)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.Installing](#2installing)  
+&nbsp;&nbsp;&nbsp;&nbsp;[3.Testing the installation](#3testing-the-installation)  
+[Fast path installation](#fast-path-installation)  
 
 Installing the requirements
 ===========================
