@@ -1,5 +1,8 @@
 This page contains a step-by-step instruction on how to install _MedPy _ from source on a Ubuntu machine. It has been tested on a virgin installation of Ubuntu 12.04 LTS, but should be equally valid for all newer and most older versions.
 
+!TODO: Recommend IPython
+`sudo apt-get install ipython`
+
 # Installing the requirements
 ## 1. Installing boost.python
 The [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/index.html) library is required to compile the graph cut python bindings. They can be installed by calling
@@ -47,14 +50,24 @@ Install:
 (a) as development version
 This will create a link to the _MedPy_ source directory in the dist-package directory of your python installation (e.g. /usr/local/lib/python2.7/dist-packages).
 `sudo python setup.py develop`
+(Ignore warnings)
 
 (b) as system package
-
+`sudo python setup.py install`
+(Ignore warnings)
 
 Uninstall:
 (a) development version
 Remove the `MedPy.egg-link` and edit the `easy-install.pth` file (remove line containing the path to the _MedPy_ source). Both files can be found in the dist-package dir (e.g. /usr/local/lib/python2.7/dist-packages).
 
-
-
 (b) system package
+Since the same installation framework (distutils) as _pip_ uses is employed, `MedPy` can be simply removed by calling
+`sudo pip uninstall medpy`
+
+Test installation:
+Create a grid image with
+`medpy_grid.py /tmp/test.nii.gz 5 -s 50,100,150 -p 0.1,0.2,0.3 -o 10,20,30`
+and then display some information about the image using
+`medpy_info.py /tmp/test.nii.gz`
+
+Or simply call `python` resp. `ipython` and then type `import medpy`. If no error message occures, you've successfully installed _MedPy_!
