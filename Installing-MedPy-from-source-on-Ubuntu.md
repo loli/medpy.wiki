@@ -15,9 +15,10 @@ _MedPy_ requires [scipy](http://http://scipy.org) as well as [numpy](http://nump
 `sudo pip install numpy`
 and then
 `sudo pip install scipy`
-both of which will take some time, as they are compiled from source.
+both of which will take some time, as they are compiled from source. During the installation, you will see a number of warnings and compiler information. Simply wait for the `Successfully installed numpy/scipy` message.
 (The Ubuntu packages of scipy and numpy might also suffice, but it is better to use the up-to-date packages from _PyPI_)
 !TODO: Test if they really suffice!
+`sudo apt-get python-numpy python-scipy`
 
 # 3. Installing nibabel (for Nifti and Analyze support)
 `sudo pip install nibabel`
@@ -32,3 +33,28 @@ both of which will take some time, as they are compiled from source.
 ## Installing ITK and python ITK bindings
 The ITK library is required for some scripts and for the full medical image processing support.
 (Is the ubuntu package enough? Probably not!)
+
+Change to dir where you want to install.
+
+Getting the sources:
+`wget https://github.com/loli/medpy/archive/master.zip`
+
+Unpack
+`unzip master.zip`
+`cd medpy-master`
+
+Install:
+(a) as development version
+This will create a link to the _MedPy_ source directory in the dist-package directory of your python installation (e.g. /usr/local/lib/python2.7/dist-packages).
+`sudo python setup.py develop`
+
+(b) as system package
+
+
+Uninstall:
+(a) development version
+Remove the `MedPy.egg-link` and edit the `easy-install.pth` file (remove line containing the path to the _MedPy_ source). Both files can be found in the dist-package dir (e.g. /usr/local/lib/python2.7/dist-packages).
+
+
+
+(b) system package
