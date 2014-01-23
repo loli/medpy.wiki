@@ -1,6 +1,14 @@
 This page contains a step-by-step instruction on how to install _MedPy_ from source on an Ubuntu machine. It has been tested on a virgin installation of Ubuntu 12.04 LTS, but should be equally valid for all newer and most older versions.
 
-If you are inpatient and simply want to test _MedPy_, see the [Fast path](#fastpath) section at the bottom of the page. Otherwise follow the more detailed description.
+If you are inpatient and simply want to test _MedPy_, see the [Fast path installation](#fast-path-installation) section at the bottom of the page. Otherwise follow the more detailed description.
+
+##### Table of contents
+[Installing the requirements](#installing-the-requirements)
+[Installing MedPy from source](#installing-medpy-from-source)
+1. [Getting the source](#1getting-the-source)
+2. [Installing](#2installing)
+3. [Testing the installation](#3testing-the-installation)
+[Fast path installation](#fast-path-installation)
 
 Installing the requirements
 ===========================
@@ -66,8 +74,8 @@ This will create a link to the _MedPy_ source directory in the dist-package dire
 
 and ignore the warnings that appear while compiling the graph-cut python bindings. Take care to not delete the sources of _MedPy_.
 
-3.Test installation
--------------------
+3.Testing the installation
+--------------------------
 Start the Python console with `python` resp. `ipython` and then type `import medpy`. If no error message occurs, you've successfully installed _MedPy_!
 _MedPy_ is shipped with a [number of scripts](./Script-shipped-with-MedPy) that are all prefixed `medpy_`. For example, you can create a grid image with
 
@@ -78,9 +86,8 @@ and then display some information about the image by calling
 `medpy_info.py test.nii.gz`
 
 
-<a name="fastpath"/>
-Fast path
-=========
+Fast path installation
+======================
 `sudo apt-get install libboost-python-dev python-numpy python-scipy python-nibabel python-dicom`
 
 `wget https://github.com/loli/medpy/archive/master.zip`
