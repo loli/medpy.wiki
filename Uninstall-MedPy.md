@@ -4,11 +4,10 @@ Remove _MedPy_ installed from PyPI with _pip_
 =============================================
 `sudo pip unistall medpy`
 
+<a name="easy_install"/>
 Remove _MedPy_ installed from PyPI with *easy_install*
 =============================================
-*easy_install* does not support the removal of packages. You'll have to remove the egg on your own, most likely by calling
-
-`sudo rm /usr/local/lib/python2.7/dist-packages MedPy*.egg`
+*easy_install* does not support the removal of packages. You'll have to remove the egg on your own from you Python installation's distribution package directory (e.g. /usr/local/lib/python2.7/dist-packages). There you can find a single egg-file starting with _MedPy_. Note that you'll need root permission to remove the file.
 
 Remove _MedPy_ installed from source in package mode
 ====================================================
@@ -16,9 +15,7 @@ If you have _pip_ available, you can use it
 
 `sudo pip unistall medpy`
 
-otherwise you must remove the egg on your own, most likely by calling
-
-`sudo rm /usr/local/lib/python2.7/dist-packages MedPy*.egg`
+Otherwise you'll have to remove the egg on your own. It is the same procedure as [described above](#easy_install) for an *easy_install* installation.
 
 Remove _MedPy_ installed from source in development mode
 ========================================================
