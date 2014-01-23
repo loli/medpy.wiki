@@ -1,9 +1,16 @@
-This page contains a step-by-step instruction on how to install _MedPy _ from source on a Ubuntu machine. It has been tested on a virgin installation of Ubuntu 12.04 LTS, but should be equally valid for all newer and most older versions.
+This page contains a step-by-step instruction on how to install _MedPy _ from source on an Ubuntu machine. It has been tested on a virgin installation of Ubuntu 12.04 LTS, but should be equally valid for all newer and most older versions.
 
-!TODO: Recommend IPython
+If you are inpatient and simply want to test _MedPy_, see the 
+[Fast path][Fast path] section below. Otherwise follow the more detailed description.
+
+Installing the requirements
+===========================
+
+IPython
+-------
+[_IPython_](http://ipython.org) is not strictly required to run _MedPy_, but I highly recommend it to any Python user. Wherever it appears in the remainder of this tutorial, you can alternatively use the Python console (started by calling `python`).
 `sudo apt-get install ipython`
 
-# Installing the requirements
 ## 1. Installing boost.python
 The [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/index.html) library is required to compile the graph cut python bindings. They can be installed by calling
 `sudo apt-get install libboost-python-dev`
@@ -23,13 +30,17 @@ both of which will take some time, as they are compiled from source. During the 
 !TODO: Test if they really suffice!
 `sudo apt-get python-numpy python-scipy`
 
+python-nibabel
+python-dicom
+
 # 3. Installing nibabel (for Nifti and Analyze support)
 `sudo pip install nibabel`
 
 # 4. Installing pydicom (for DICOM support)
 `sudo pip install pydicom`
 
-## Installing MedPy from source
+Installing MedPy from source
+============================
 ### 1. Getting the source
 
 
@@ -71,3 +82,13 @@ and then display some information about the image using
 `medpy_info.py /tmp/test.nii.gz`
 
 Or simply call `python` resp. `ipython` and then type `import medpy`. If no error message occures, you've successfully installed _MedPy_!
+
+Fast path
+=========
+`sudo apt-get install libboost-python-dev python-numpy python-scipy python-nibabel python-dicom`
+`wget https://github.com/loli/medpy/archive/master.zip`
+`unzip master.zip`
+`cd medpy-master`
+`sudo python setup.py install`
+
+
