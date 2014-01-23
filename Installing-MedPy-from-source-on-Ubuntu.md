@@ -9,6 +9,7 @@ Installing the requirements
 IPython
 -------
 [_IPython_](http://ipython.org) is not strictly required to run _MedPy_, but I highly recommend it to any Python user. Wherever it appears in the remainder of this tutorial, you can alternatively use the Python console (started by calling `python`).
+
 `sudo apt-get install ipython`
 
 ## 1. Installing boost.python
