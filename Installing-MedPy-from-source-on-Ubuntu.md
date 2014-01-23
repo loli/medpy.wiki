@@ -1,6 +1,6 @@
 This page contains a step-by-step instruction on how to install _MedPy _ from source on an Ubuntu machine. It has been tested on a virgin installation of Ubuntu 12.04 LTS, but should be equally valid for all newer and most older versions.
 
-If you are inpatient and simply want to test _MedPy_, see the [Fast path][Fast path] section below. Otherwise follow the more detailed description.
+If you are inpatient and simply want to test _MedPy_, see the [Fast path](#fastpath) section below. Otherwise follow the more detailed description.
 
 Installing the requirements
 ===========================
@@ -26,7 +26,7 @@ _MedPy_ requires [scipy](http://http://scipy.org) as well as [numpy](http://nump
 
 4.NiBabel and PyDicom
 ---------------------
-Two libraries for reading and writing medical image format (NIfTI, Analyze and Dicom). They should be installed for the minimal IO functionalities. For a wider support of image formats, see the [Installing recommendations] page.
+Two libraries for reading and writing medical image format (NIfTI, Analyze and Dicom). They should be installed for the minimal IO functionalities. For a wider support of image formats, see the [Installing ITK bindings][./Installing-ITK-bindings] page.
 
 `sudo apt-get python-nibabel python-dicom`
 
@@ -60,16 +60,19 @@ This will create a link to the _MedPy_ source directory in the dist-package dire
 
 and ignore the warnings that appear while compiling the graph-cut python bindings. Take care to not delete the sources of _MedPy_.
 
+3.Test installation
+-------------------
+Start the Python console with `python` resp. `ipython` and then type `import medpy`. If no error message occurs, you've successfully installed _MedPy_!
+_MedPy_ is shipped with a [number of scripts][./Script-shipped-with-MedPy] that are all prefixed `medpy_`. For example, you can create a grid image with
 
+`medpy_grid.py test.nii.gz 5 -s 50,100,150 -p 0.1,0.2,0.3 -o 10,20,30`
 
-Test installation:
-Create a grid image with
-`medpy_grid.py /tmp/test.nii.gz 5 -s 50,100,150 -p 0.1,0.2,0.3 -o 10,20,30`
 and then display some information about the image using
-`medpy_info.py /tmp/test.nii.gz`
 
-Or simply call `python` resp. `ipython` and then type `import medpy`. If no error message occures, you've successfully installed _MedPy_!
+`medpy_info.py test.nii.gz`
 
+
+<a name="fastpath"/>
 Fast path
 =========
 `sudo apt-get install libboost-python-dev python-numpy python-scipy python-nibabel python-dicom`
