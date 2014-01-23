@@ -10,6 +10,7 @@ If you are inpatient and simply want to test _MedPy_, see the [Fast path install
 &nbsp;&nbsp;&nbsp;&nbsp;[3.Testing the installation](#3testing-the-installation)  
 [Fast path installation](#fast-path-installation)  
 
+<a name="installing-the-requirements"/>
 Installing the requirements
 ===========================
 All required packages are part of the standard Ubuntu repository.
@@ -38,8 +39,10 @@ Two libraries for reading and writing medical image formats (NIfTI, Analyze and 
 
 `sudo apt-get install python-nibabel python-dicom`
 
+<a name="installing-medpy-from-source"/>
 Installing MedPy from source
 ============================
+<a name="1getting-the-source"/>
 1.Getting the source
 ---------------------
 Here I only describe the easiest way. Alternatively, you could clone the git repository.
@@ -56,6 +59,7 @@ and enter the source directory
 
 `cd medpy-master`
 
+<a name="2installing"/>
 2.Installing
 ------------
 _MedPy_ can be installed in two modes: **package** or **development**. In the former, the compiled _MedPy_ egg is installed in the distribution package directory of your Python installation. In *development* mode, only a package link to to the source directory is placed in the distribution package directory. This way, all changes made to the source are directly available system-wide.
@@ -74,6 +78,7 @@ This will create a link to the _MedPy_ source directory in the dist-package dire
 
 and ignore the warnings that appear while compiling the graph-cut python bindings. Take care to not delete the sources of _MedPy_.
 
+<a name="3testing-the-installation"/>
 3.Testing the installation
 --------------------------
 Start the Python console with `python` resp. `ipython` and then type `import medpy`. If no error message occurs, you've successfully installed _MedPy_!
@@ -85,7 +90,7 @@ and then display some information about the image by calling
 
 `medpy_info.py test.nii.gz`
 
-
+<a name="fast-path-installation"/>
 Fast path installation
 ======================
 `sudo apt-get install libboost-python-dev python-numpy python-scipy python-nibabel python-dicom`
