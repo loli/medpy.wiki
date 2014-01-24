@@ -1,42 +1,42 @@
 Welcome to the MedPy wiki!  
-Welcome, what MedPy is (shortly) and what you can find in this Wiki.
+<blockquote>!TODO: Welcome, what MedPy is (shortly) and what you can find in this Wiki.</blockquote>
 
 ##### Installing MedPy
-[Installing MedPy from PyPI (Ubuntu)](./Installing-MedPy-from-PyPI-(Ubuntu\))
+[Installing MedPy from PyPI (Ubuntu)](./Installing-MedPy-from-PyPI-(Ubuntu\))  
 [Installing MedPy from source (Ubuntu)](./Installing-MedPy-from-source-(Ubuntu\))  
 [Uninstalling MedPy (Ubuntu)](./Uninstalling-MedPy-(Ubuntu\))  
 
 ##### Using MedPy as a library
-[Loading and saving images](./IO-basics)
-[Basic image manipulation](./Basic-image-manipulation)
-[Some filter examples](./Filter-examples)
-[Short description of the functionality](./list-of-methods)
+[Loading and saving images](./IO-basics)  
+[Basic image manipulation](./Basic-image-manipulation)  
+[Some filter examples](./Filter-examples)  
+[Short description of the functionality](./list-of-methods)  
 
 ##### Using the MedPy scripts
-[Basic usage of the MedPy scripts](./MedPy-scripts-examples)
-[Short description of the MedPy scripts](./MedPy-scripts)
+[Basic usage of the MedPy scripts](./MedPy-scripts-examples)  
+[Short description of the MedPy scripts](./MedPy-scripts)  
 
 ##### 3rd party packages
-[Dependencies](./Dependencies)
-[Recommendations](./Recommendations)
-[Optional packages](./Optional-packages)
+[Dependencies](./Dependencies)  
+[Recommendations](./Recommendations)  
+[Optional packages](./Optional-packages)  
 
 ##### Manuals
-[Image pre-processing with MedPy](./Pre-processing-tutorial)
-[Graph cuts with MedPy](./Graph-cuts-tutorial)
-[Machine learning with MedPy and scikit-learn](./Maschine-learning-tutorial)
-[The ITK Python bindings](./ITK-tutorial)
+[Image pre-processing with MedPy](./Pre-processing-tutorial)  
+[Graph cuts with MedPy](./Graph-cuts-tutorial)  
+[Machine learning with MedPy and scikit-learn](./Maschine-learning-tutorial)  
+[The ITK Python bindings](./ITK-tutorial)  
 
 ##### MedPy and ITK
-[Why ITK with Python bindings?](./Why-ITK)
-[Using the Ubuntu package](./ITK-Ubuntu-package)
-[Compiling ITK with Python bindings](./ITK-compiling)
+[Why ITK with Python bindings?](./Why-ITK)  
+[Using the Ubuntu package](./ITK-Ubuntu-package)  
+[Compiling ITK with Python bindings](./ITK-compiling)  
 
 ##### Developing with MedPy
-[Installing MedPy in development mode (Ubuntu)](./Installing-MedPy-in-development-mode-(Ubuntu\))
+[Installing MedPy in development mode (Ubuntu)](./Installing-MedPy-in-development-mode-(Ubuntu\))  
 
 ##### Contributing to MedPy
-(yet-to-come)
+(yet-to-come)  
 
 ##### MedPy API
-(yet-to-come)
+(yet-to-come)  
