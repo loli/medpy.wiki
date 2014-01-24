@@ -2,19 +2,25 @@ MedPy is shipped with a number of python scripts (little programs) that are inst
 
 basic image manipulation
 ------------------------
-medpy_info.py
-Prints some basic information about an image.
-medpy_convert.py
-Convert between two image formats. Alternatively can be used to create an empty image by example.
-medpy_create_empty_volume_by_example.py
+* medpy_info.py
+Prints basic information about an image to the stdout.
+* medpy_convert.py
+Converts between two image formats. Alternatively can be used to create an empty image by example.
+* medpy_create_empty_volume_by_example.py
 Can be used to create an empty image by example. [! Already available through MedPy convert!]
-medpy_resample.py
+* medpy_resample.py
 Resample an image using bspline for interpolation. [!Description mentions parameters that do not exist!]
-medpy_set_pixel_spacing.py
+* medpy_set_pixel_spacing.py
 Manually set the pixel/voxel spacing of an image. [!Change, such that it can work on an image directly]
 
-
-medpy_anisotropic_diffusion.py
+image filters
+-------------
+* medpy_gradient.py
+Gradient magnitude image filter. Output is float.
+* medpy_morphology.py
+Apply binary morphology (dilation, erosion, opening or closing) to a binary image.
+* medpy_anisotropic_diffusion.py
+Apply the edge preserving anisotropic diffsuion filter to an image.
 
 medpy_extract_sub_volume.py
 
