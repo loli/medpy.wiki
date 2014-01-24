@@ -1,3 +1,4 @@
+<blockquote>!TODO: Have to add how to remove scripts in development case</blockquote>
 The best way to remove _MedPy_ from your system depends on how you've installed it.
 
 ### Remove _MedPy_ installed from PyPI with _pip_
