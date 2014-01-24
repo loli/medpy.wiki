@@ -1,7 +1,7 @@
 <a name="top"/>
-_MedPy_ is shipped with a number of python scripts (little programs) that are installed on your system together with _MedPy_. On this page you can find a short overview over these scripts, classified into categories.
+_MedPy_ is shipped with a number of python scripts (little programs) that are installed on your system together with _MedPy_. On this page you can find a short overview over these scripts.
 
-**Content**  
+**Categories**  
 [basic image manipulation](#basic)  
 [image volume manipulation](#volume)  
 [binary image manipulation](#binary)  
