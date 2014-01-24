@@ -1,28 +1,19 @@
-(under construction)
+<a name="top"/>
 _MedPy_ is shipped with a number of python scripts (little programs) that are installed on your system together with _MedPy_. On this page you can find a short overview over these scripts, classified into categories.
 
-**Content**
-<a name="basic"/>
-[basic image manipulation](#basic)
-<a name="volume"/>image volume manipulation
+**Content**  
+[basic image manipulation](#basic)  
+[image volume manipulation](#volume)  
+[binary image manipulation](#binary)  
+[image filters](#filter)  
+[magnetic resonance (MR) related](#mr)  
+[graph cut](#gc)  
+[scripts requiring ITK](#itk)  
+[others](#others)  
 
-<a name="binary"/>
-#### binary image manipulation
-
-<a name="filter"/>
-#### image filters
-<a name="mr"/>
-#### magnetic resonance (MR) related
-
-<a name="gc"/>
-#### graph cut
-
-
-<a name="itk"/>
-#### scripts requiring ITK
-<a name="others"/>
 
 <a name="basic"/>
+[*top*](#top)
 #### basic image manipulation
 **medpy_info.py**  
 Prints basic information about an image to the stdout.
@@ -54,6 +45,7 @@ Extracts the min and max intensity values of one or more images.
 Swap two image dimensions.
 
 <a name="volume"/>
+[*top*](#top)
 #### image volume manipulation
 **medpy_extract_sub_volume.py**  
 Extracts a sub volume from an image.
@@ -90,6 +82,7 @@ Takes a number of 2D volumes and creates a 3D volume from them.
 <blockquote>!TODO: Describing text is absolutely unclear: Does it re-slice 3D to 4D OR collect 2D slices into a 4D volume?</blockquote>
 
 <a name="binary"/>
+[*top*](#top)
 #### binary image manipulation
 **medpy_merge.py**  
 Performs a logical OR on two binary images.
@@ -106,6 +99,7 @@ Apply binary morphology (dilation, erosion, opening or closing) to a binary imag
 Apply the edge preserving anisotropic diffusion filter to an image.
 
 <a name="mr"/>
+[*top*](#top)
 #### magnetic resonance (MR) related
 **medpy_apparent_diffusion_coefficient.py**  
 Computes the apparent diffusion coefficient (ADC) map from two diffusion weight (DW) volumes acquired with different b-values.
@@ -115,8 +109,8 @@ Standardizes the intensity ranges of a number of MR images and produces a corres
 
 
 <a name="gc"/>
-graph cut
----------
+[*top*](#top)
+#### graph cut
 <blockquote>!TODO: GC based on (and shipped with, ask!) Max-flow/min-cut by Boykov-Kolmogorov algorithm, http://vision.csd.uwo.ca/code/ 3.01</blockquote>
 See the [graph-cut tutorial](./Graph_cut_tutorial) for a detailed explanation on how to use these scripts.
 
@@ -149,8 +143,10 @@ Takes to label maps and superimpose them to create a new label image with more r
 
 
 <a name="itk"/>
+[*top*](#top)
 #### scripts requiring ITK
 All of the scripts in this section require the [ITK Python binding to be installed](./install_itk).
+
 **medpy_itk_smoothing.py**  
 Applies the edge preserving anisotropic diffusion filter to an image.
 
@@ -162,6 +158,7 @@ Applies a watershed filter, results in a label map / region image.
 
 
 <a name="others"/>
+[*top*](#top)
 #### others
 **medpy_check_marker_intersection.py**  
 Special marker intersection check for the MICCAI'12 cardiac segmentation challenge.
