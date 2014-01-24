@@ -1,8 +1,26 @@
 (under construction)
 _MedPy_ is shipped with a number of python scripts (little programs) that are installed on your system together with _MedPy_. On this page you can find a short overview over these scripts, classified into categories.
 
-<a name="basic"/>basic image manipulation
+**Content**
+<a name="basic"/>
+[basic image manipulation](#basic)
 <a name="volume"/>image volume manipulation
+
+<a name="binary"/>
+#### binary image manipulation
+
+<a name="filter"/>
+#### image filters
+<a name="mr"/>
+#### magnetic resonance (MR) related
+
+<a name="gc"/>
+#### graph cut
+
+
+<a name="itk"/>
+#### scripts requiring ITK
+<a name="others"/>
 
 <a name="basic"/>
 #### basic image manipulation
@@ -80,55 +98,73 @@ Performs a logical OR on two binary images.
 #### image filters
 **medpy_gradient.py**  
 Gradient magnitude image filter. Output is float.
+
 **medpy_morphology.py**  
 Apply binary morphology (dilation, erosion, opening or closing) to a binary image.
+
 **medpy_anisotropic_diffusion.py**  
 Apply the edge preserving anisotropic diffusion filter to an image.
 
-magnetic resonance (MR) related
--------------------------------
+<a name="mr"/>
+#### magnetic resonance (MR) related
 **medpy_apparent_diffusion_coefficient.py**  
 Computes the apparent diffusion coefficient (ADC) map from two diffusion weight (DW) volumes acquired with different b-values.
+
 **medpy_intensity_range_standardization.py**  
 Standardizes the intensity ranges of a number of MR images and produces a corresponding model that can be applied to new images.
 
+
+<a name="gc"/>
 graph cut
 ---------
-[!TODO: GC based on (and shipped with, ask!) Max-flow/min-cut by Boykov-Kolmogorov algorithm, http://vision.csd.uwo.ca/code/ 3.01]
+<blockquote>!TODO: GC based on (and shipped with, ask!) Max-flow/min-cut by Boykov-Kolmogorov algorithm, http://vision.csd.uwo.ca/code/ 3.01</blockquote>
 See the [graph-cut tutorial](./Graph_cut_tutorial) for a detailed explanation on how to use these scripts.
+
 **medpy_graphcut_voxel.py**  
 Executes a voxel based graph cut. Only supports the boundary term.
+
 **medpy_graphcut_label.py**  
 Executes a label based graph cut. Only supports the boundary term.
+
 **medpy_graphcut_label_bgreduced.py**  
 Executes a label based graph cut. Only supports the boundary term. Reduces the input image by considering only the region defined by the bounding box around the background markers.
+
 **medpy_graphcut_label_wsplit.py**  
 Executes a label based graph cut. Only supports the boundary term. Reduces the memory requirements by splitting the image into a number of sub-volumes. Note that this will result in a non-optimal cut.
+
 **medpy_graphcut_label_w_regional.py**  
 Executes a label based graph cut. With boundary and regional term.
+
 **medpy_count_labels.py**  
 Counts the number of unique intensity values in an image i.e. the amount of labelled regions.
-[!TODO: rename to medpy_label_count.py**  ]
+<blockquote>!TODO: rename to medpy_label_count.py</blockquote>
+
 **medpy_reduce.py**  
 Fits the labelled regions of a label map image to a binary segmentation map.
-[!TODO: Rename this to medpy_label_fit_to_mask.py**  ]
+<blockquote>!TODO: Rename this to medpy_label_fit_to_mask.py</blockquote>
+
 **medpy_superimposition.py**  
 Takes to label maps and superimpose them to create a new label image with more regions.
-[!TODO: rename to medpy_label_superimposition.py**  ]
+<blockquote>!TODO: rename to medpy_label_superimposition.py</blockquote>
 
-scripts requiring ITK
----------------------
+
+<a name="itk"/>
+#### scripts requiring ITK
 All of the scripts in this section require the [ITK Python binding to be installed](./install_itk).
 **medpy_itk_smoothing.py**  
 Applies the edge preserving anisotropic diffusion filter to an image.
+
 **medpy_itk_gradient.py**  
 Applies a gradient magnitude filter.
+
 **medpy_itk_watershed.py**  
 Applies a watershed filter, results in a label map / region image.
 
-others
-------
+
+<a name="others"/>
+#### others
 **medpy_check_marker_intersection.py**  
 Special marker intersection check for the MICCAI'12 cardiac segmentation challenge.
+
 **medpy_evaluate_miccai2007.py**  
 Performs binary segmentation evaluation according to the MICCAI'07 SLiver challenge.
