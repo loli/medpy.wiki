@@ -63,7 +63,7 @@ image[background_mask].shape
 ```
 
 #### Region growing
-Let us implement a numpy-style region n-dimensional growing algorithm.
+Let us implement a numpy-style n-dimensional region growing algorithm.
 ```python
 import numpy
 from scipy.ndimage import label
