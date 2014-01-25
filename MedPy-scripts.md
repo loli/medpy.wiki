@@ -99,6 +99,10 @@ Apply binary morphology (dilation, erosion, opening or closing) to a binary imag
 **medpy_anisotropic_diffusion.py**  
 Apply the edge preserving anisotropic diffusion filter to an image.
 
+**medpy_watershed.py
+Applies a watershed filter, results in a label map / region image.
+<blockquote>!TODO: Link binary in setup.py</blockquote>
+
 <a name="mr"/>
 [*&#8593;top*](#top)
 #### magnetic resonance (MR) related
