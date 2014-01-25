@@ -71,8 +71,11 @@ def region_growing(img, seed, minthr, maxthr, structure = None):
 	img[seed] = minthr
 	thrimg = (img < maxthr) & (img >= minthr)
 	lmap, _ = label(thrimg, structure = structure)
-	lid = lmap[seed][0]
-	return lid == lmap
+	lids = numpy.unique(lmap[seed])
+	region = numpy.zeros(img.shape, numpy.bool)
+	for lid in lids:
+		region |= lmap == lid
+	return region
 ```
 Neat, eh? Lets get through it step by step. First we define the function's signature.
 ```python
@@ -92,13 +95,19 @@ lmap, _ = label(thrimg, structure = structure)
 ```
 Now we use the labelling from `scipy.ndimage`, which labels all unconnected (where connectedness is defined by our structure element) binary objects in the threshold image with different label ids. The result is hence an unsigned integer image.
 ```python
-lid = lmap[seed][0] # Problem: Multiple seed points that define unconnected regions!
+lids = numpy.unique(lmap[seed])
 ```
-Now we mask the label map image with our seed binary mask and obtain a list of the label ids at the position of the seeds. Of course, it would be possible, that the seed points are located in different label regions. That's where our first line comes into play: We assigned the `minthr` value to these voxels, such that they are guaranteed to have been segmented in the segmentation step.
+Now we mask the label map image with our seed binary mask and obtain a list of the label ids at the position of the seeds. Of course, it would be problematic, if the seeds would lie in the background area. That's where our first line comes into play: We assigned the `minthr` value to these voxels, such that they are guaranteed to have been segmented in the segmentation step.
 ```python
-return lid == lmap
+region = numpy.zeros(img.shape, numpy.bool)
+for lid in lids:
+	region |= lmap == lid
 ```
-Finally, we simply return the label object from the label map that lies under the seed points.
+We now have the ids of all labels in which lies at least one of our seed points. We simply extract their locations from the label map and combine them into a segmentation region image by the logical-or operator.
+```python
+return region
+```
+Finally, we return the obtained segmentation region.
 
 Done. Note the way we use a combination of masks, labels and existing function for a fast, robust and n-dimensional region growing implementation without ever attempting any iteration over the image, but rather implicitly making use of the numpy broadcasting rules.
 This is very important if your goal is speed as often the case in the processing of large images.
