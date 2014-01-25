@@ -1,7 +1,7 @@
 On this page you will find the basics about loading and saving medical images with _MedPy_. All examples use IPython, which I really recommend over the standard Python console. Please see [here](./Installing-MedPy-from-source-(Ubuntu\)#wiki-installing-the-requirements) on how to install it.
 
 ##### Getting a medical image
-First, you'll need a medical image. If you've followed the installation instructions, your _MedPy_ installation will be able to handle NIfTI, Analyze and DICOM file format. See the [supported image formats](./List_of_supported_image_formats) list.
+First, you'll need a medical image. If you've followed the installation instructions, your _MedPy_ installation will be able to handle NIfTI, Analyze and DICOM file format. See the [supported image formats](./List-of-supported-image-formats) list.
 If you don't have any image in these formats ready, take a look at the [NIH pages](http://nifti.nimh.nih.gov/nifti-1/data) and get e.g. the *avg152T1_RL_nifti.nii.gz* volume (an average MRI T1 brain). Place it somewhere you can find it and give it a nicer name (e.g. *image.nii.gz*).
 
 ##### Loading an image
