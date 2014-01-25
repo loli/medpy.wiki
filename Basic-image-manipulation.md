@@ -14,15 +14,30 @@ mask.shape
 mask.dtype.type
 > numpy.bool_
 ```
-
-
+Assuming you have an upper as well as a lower threshold, you can use
 ```python
-mask = image > 100 & image < 200
+mask = (image > 100) & (image < 200)
 ```
+Note the brackets around the expressions, which are required since the logical-`&` is stronger than the `>`.
 
+To obtain a mask for all voxels with a certain intensity value, e.g. 0 in this case, call
 ```python
 mask = 0 == image
 ```
+I use here the `constant-first` notation, but
+```python
+mask = image == 0
+```
+would be equivalent, only slightly less readable and fail-safe.
+
+I've talked about the power of numpy and we are actually already using it all the time. Now we will inclue the module itself and use one of its convenient functions to count the number of `True` values in the mask
+```python
+import numpy
+numpy.count_nonzero(mask)
+> 60
+```
+
+len(mask[mask])
 
 #### Working with a mask
 ```python
