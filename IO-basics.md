@@ -48,10 +48,8 @@ The profile tells us that the function expects an image (in the form of a numpy 
  save(image, "modified_image.nii", header)
 ```
 in the current directory as an uncompressed NIfTI image.
-http://www.itksnap.org
-`apt-get install itksnap`
-or
-`apt-get install amide`
 
 ##### Taking a look at the image
-If you are
+If you are not familiar with medical images, I would recommend you [ITKSnap](http://www.itksnap.org) as a viewer, which is fast, easy to handle and can open virtually all image formats. On Ubuntu systems, simply call `apt-get install itksnap` to get it.
+
+Now open the original and the modified images in ITKSnap or the image viewer of your choice. You see the changes? An isn't it easy to do medical image processing with Python? If you are not yet convinced, take a look at the [examples of basic image manipulation](./Basic-image-manipulation).
