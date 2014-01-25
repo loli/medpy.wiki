@@ -13,7 +13,7 @@ We start the Python console with `ipython` (resp. `python`). First, we import th
 ```python
  load?
 ```
-We now load out image by calling
+We now load our image by calling
 ```python
  image, header = load('image.nii.gz')
 ```
@@ -29,7 +29,7 @@ shows us that the image is a numpy ndarray object, which is essentially a matrix
 What about our second object, the header? This object is used to carry the meta-information about the image (e.g. the voxel spacing and offset). It's type depends on the 3rd party library used to load the image.
 ```python
  type(header)
- > nibabel.nifti1.Nifti1Image # but can be other
+ > nibabel.nifti1.Nifti1Image # but can be another type
 ```
 
 #### Modify the image
