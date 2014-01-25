@@ -11,6 +11,7 @@ Welcome to the MedPy wiki!
 [Basic image manipulation](./Basic-image-manipulation)  
 [Some filter examples](./Filter-examples)  
 [Short description of the functionality](./list-of-methods)  
+[List of supported image formats](./List-of-supported-image-formats)
 
 ##### Using the MedPy scripts
 [Basic usage of the MedPy scripts](./MedPy-scripts-examples)  
