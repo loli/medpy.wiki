@@ -1,4 +1,4 @@
-On this page you will find the basics about loading and saving medical images with _MedPy_. All examples use IPython, which I really recommend over the standard Python console. Please see [here](./Installing-MedPy-from-source-(Ubuntu)#wiki-installing-the-requirements) on how to install it.
+On this page you will find the basics about loading and saving medical images with _MedPy_. All examples use IPython, which I really recommend over the standard Python console. Please see [here](./Installing-MedPy-from-source-(Ubuntu\)#wiki-installing-the-requirements) on how to install it.
 
 ##### Getting a medical image
 First, you'll need a medical image. If you've followed the installation instructions, your _MedPy_ installation will be able to handle NIfTI, Analyze and DICOM file format. See the [supported image formats](./List_of_supported_image_formats) list.
@@ -32,12 +32,14 @@ What about our second object, the header? This object is used to carry the meta-
  > nibabel.nifti1.Nifti1Image # but can be other
 ```
 
+#### Modify the image
 Now let us modify the image with a simple operation. Let us say, we want to set all values above the images mean intensity to the highest intensity value. With the amazing power of Python/NumPy, we simply call 
 ```python
  image[image > image.mean()] = image.max()
 ```
 Don't worry if you do not understand this yet. You will get to know more about manipulating matrices in the tutorials on this page and there is a lot of help about NumPy on the web.
 
+#### Save the image
 Finally, we want to save our modified image back into a file. First load the `save`-function and take a look at its description
 ```python
  from medpy.io import save
