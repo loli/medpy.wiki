@@ -18,9 +18,9 @@ Welcome to the MedPy wiki!
 [List of all MedPy scripts](./MedPy-scripts)  
 
 ##### 3rd party packages
-[Dependencies](./Dependencies)  
-[Recommendations](./Recommendations)  
-[Optional packages](./Optional-packages)  
+[Dependencies](./Dependencies) (to-come)  
+[Recommendations](./Recommendations) (to-come)  
+[Optional packages](./Optional-packages) (to-come)  
 
 ##### Manuals
 [Image pre-processing with MedPy](./Pre-processing-tutorial)  
