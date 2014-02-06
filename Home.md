@@ -15,7 +15,7 @@ Welcome to the MedPy wiki!
 
 ##### Using the MedPy scripts
 [Basic usage of the MedPy scripts](./MedPy-scripts-examples)  
-[Short description of the MedPy scripts](./MedPy-scripts)  
+[List of all MedPy scripts](./MedPy-scripts)  
 
 ##### 3rd party packages
 [Dependencies](./Dependencies)  
