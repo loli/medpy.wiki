@@ -23,15 +23,15 @@ Welcome to the MedPy wiki!
 [Optional packages](./Optional-packages) (to-come)  
 
 ##### Manuals
-[Image pre-processing with MedPy](./Pre-processing-tutorial)  
-[Graph cuts with MedPy](./Graph-cuts-tutorial)  
-[Machine learning with MedPy and scikit-learn](./Maschine-learning-tutorial)  
-[The ITK Python bindings](./ITK-tutorial)  
+[Image pre-processing with MedPy](./Pre-processing-tutorial) (to-come)  
+[Graph cuts with MedPy](./Graph-cuts-tutorial) (to-come)  
+[Machine learning with MedPy and scikit-learn](./Maschine-learning-tutorial) (to-come)  
+[The ITK Python bindings](./ITK-tutorial) (to-come)  
 
 ##### MedPy and ITK
-[Why ITK with Python bindings?](./Why-ITK)  
-[Using the Ubuntu package](./ITK-Ubuntu-package)  
-[Compiling ITK with Python bindings](./ITK-compiling)  
+[Why ITK with Python bindings?](./Why-ITK) (to-come)  
+[Using the Ubuntu package](./ITK-Ubuntu-package) (to-come)  
+[Compiling ITK with Python bindings](./ITK-compiling) (to-come)  
 
 ##### Developing with MedPy
 [Installing MedPy in development mode (Ubuntu)](./Installing-MedPy-in-development-mode-(Ubuntu))  
