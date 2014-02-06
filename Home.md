@@ -2,9 +2,9 @@ Welcome to the MedPy wiki!
 <blockquote>!TODO: Welcome, what MedPy is (shortly) and what you can find in this Wiki.</blockquote>
 
 ##### Installing MedPy
-[Installing MedPy from PyPI (Ubuntu)](./Installing-MedPy-from-PyPI-(Ubuntu\))  
-[Installing MedPy from source (Ubuntu)](./Installing-MedPy-from-source-(Ubuntu\))  
-[Uninstalling MedPy (Ubuntu)](./Uninstalling-MedPy-(Ubuntu\))  
+[Installing MedPy from PyPI (Ubuntu)](./Installing-MedPy-from-PyPI-(Ubuntu))  
+[Installing MedPy from source (Ubuntu)](./Installing-MedPy-from-source-(Ubuntu))  
+[Uninstalling MedPy (Ubuntu)](./Uninstalling-MedPy-(Ubuntu))  
 
 ##### Using MedPy as a library
 [Loading and saving images](./IO-basics)  
@@ -34,7 +34,7 @@ Welcome to the MedPy wiki!
 [Compiling ITK with Python bindings](./ITK-compiling)  
 
 ##### Developing with MedPy
-[Installing MedPy in development mode (Ubuntu)](./Installing-MedPy-in-development-mode-(Ubuntu\))  
+[Installing MedPy in development mode (Ubuntu)](./Installing-MedPy-in-development-mode-(Ubuntu))  
 
 ##### Contributing to MedPy
 (yet-to-come)  
