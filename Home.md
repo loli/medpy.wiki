@@ -9,8 +9,8 @@ Welcome to the MedPy wiki!
 ##### Using MedPy as a library
 [Loading and saving images](./IO-basics)  
 [Basic image manipulation](./Basic-image-manipulation)  
-[Some filter examples](./Filter-examples)  
-[Short description of the functionality](./list-of-methods)  
+[Some filter examples](./Filter-examples) <to-come>
+[List of all functionalities](./list-of-methods) <to-come>
 [List of supported image formats](./List-of-supported-image-formats)
 
 ##### Using the MedPy scripts
