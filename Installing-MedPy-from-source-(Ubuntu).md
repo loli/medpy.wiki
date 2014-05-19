@@ -91,7 +91,7 @@ and then display some information about the image by calling
 `medpy_info.py test.nii.gz`
 
 <a name="fast-path-installation"/>
-Fast path installation
+Fast track installation
 ======================
 `sudo apt-get install libboost-python-dev python-numpy python-scipy python-nibabel python-dicom`
 
