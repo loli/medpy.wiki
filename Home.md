@@ -1,3 +1,5 @@
+<blockquote>!TODO: Update this list with the scripts contained in version 0.2.1.</blockquote>
+
 **Welcome to the MedPy wiki!**
 
 MedPy is a medical image processing library developed in Python. It provides a number of standard low-level image manipulation routines, such as loading, saving, meta-data manipulation and re-slicing. Additionally, some advanged image processing methods are implemented, such as graph cuts, image filtering, gradient compuation and image intensity stadardization.
@@ -6,10 +8,22 @@ The most popular methods come wrapped in command-line scripts for direct usage.
 
 In this wiki, you will find instruction on how to install the library, basic tutorials of its functionalities and information on how to contribute.
 
-[Link-name2](#Installing MedPy)
+***
+**Contents:**  
+[Installing MedPy](#Installing-MedPy)  
+[Using MedPy as a library](#Using-MedPy-as-a-library)  
+[Using the MedPy scripts](#Using-the-MedPy-scripts)  
+[3rd party packages](#3rd-party-packages)  
+[Manuals](#Manuals)  
+[MedPy and ITK](#MedPy-and-ITK)  
+[Developing with MedPy](#Developing-with-MedPy)  
+[Contributing to MedPy](#Contributing-to-MedPy)  
+[MedPy API](#MedPy-API)
+
+***
 
 
-<blockquote>!TODO: Update this list with the scripts contained in version 0.2.1.</blockquote>
+
 
 ##### Installing MedPy
 [Installing MedPy from PyPI (Ubuntu)](./Installing-MedPy-from-PyPI-(Ubuntu))  
