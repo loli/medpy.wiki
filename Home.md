@@ -6,6 +6,7 @@ The most popular methods come wrapped in command-line scripts for direct usage.
 
 In this wiki, you will find instruction on how to install the library, basic tutorials of its functionalities and information on how to contribute.
 
+[Link-name2](#Installing MedPy)
 
 
 <blockquote>!TODO: Update this list with the scripts contained in version 0.2.1.</blockquote>
