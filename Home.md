@@ -1,8 +1,15 @@
-**The wiki is no longer updated**: For installation instructions, tutorials and the API documentation have a look at http://pythonhosted.org//MedPy/.
+# Note: The wiki is no longer updated!
+
+For installation instructions, tutorials and the API documentation have a look at http://pythonhosted.org//MedPy/.
+
 
 ***
 ***
 ***
+***
+***
+***
+
 
 <blockquote>!TODO: Update this list with the scripts contained in version 0.2.1.</blockquote>
 
